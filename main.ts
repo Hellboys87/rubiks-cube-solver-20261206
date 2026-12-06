@@ -435,8 +435,8 @@ function buildTables() {
 
 // ------------------------------------------------------------ search budget
 // Deterministic: work is bounded by node counts, never by the clock.
-const TOTAL_NODE_BUDGET = 400000000;
-const PER_CUBE_NODE_CAP = 60000000;
+const TOTAL_NODE_BUDGET = 900000000;
+const PER_CUBE_NODE_CAP = 120000000;
 const ENUM_CALL_CAP = 600000;
 const PHASE2_PER_SOLUTION_CAP = 250000;
 const PHASE1_MAX_DEPTH = 13;
